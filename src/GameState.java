@@ -1,2 +1,6 @@
-public class GameState {
+public enum GameState {
+    NOT_STARTED,
+    IN_PROGRESS,
+    DRAW,
+    COMPLETED
 }

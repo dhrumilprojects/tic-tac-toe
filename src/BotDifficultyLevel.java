@@ -1,2 +1,5 @@
-public class BotDifficultyLevel {
+public enum BotDifficultyLevel {
+    EASY,
+    MEDIUM,
+    HARD
 }
